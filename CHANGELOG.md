@@ -1,5 +1,15 @@
 # Sürüm Notları
 
+## 0.3.0, 25 Aralık 2026
+
+- **Bugün** ekranı: bekleyen siparişler, yanıt bekleyen talepler, geciken faturalar ve yedi gün içinde biten hizmetler.
+- **Destek** bölümü: talepler, durumu, önceliği ve son mesajı.
+- Dilim simgesinin üstünde bekleyen sipariş sayısı.
+- Yeni sipariş gelince Chrome bildirimi. **Ayarlar**’dan kapatılır.
+- Siparişlerdeki **İşlemde** süzgeci artık boş dönmez.
+- Hizmet listesi son yenileme tarihini değil bitiş tarihini gösterir.
+- Destek bölümü için anahtarınıza `Tickets/GetTickets` ve `Tickets/GetTicket` izinlerini ekleyin.
+
 ## 0.2.0, 25 Aralık 2026
 
 - **Ayarlar**’da **Yeni Sürüme Bak** düğmesi. Yalnızca siz basınca çalışır.
