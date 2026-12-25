@@ -37,9 +37,13 @@ Görüntülerdeki kişiler ve kayıtlar uydurmadır.
 
 ## Kurulum
 
-1. Sağdaki **Releases** (sürümler) bölümünden `Dilim-0.1.0.zip` dosyasını indirin ve bir klasöre çıkarın.
+1. Sağdaki **Releases** (sürümler) bölümünden `Dilim-0.2.0.zip` dosyasını indirin ve bir klasöre çıkarın.
 2. Chrome’da `chrome://extensions` sayfasını açın, **Geliştirici modu**’nu açın.
 3. **Paketlenmemiş öğe yükle** ile klasörü seçin.
+
+## Güncelleme
+
+**Ayarlar**’ın altındaki **Yeni Sürüme Bak**’a basın. Yeni sürüm varsa indirip eski klasörün üzerine çıkarın, sonra `chrome://extensions` sayfasında eklentinin yenileme simgesine basın. Bağlantılarınız yerinde kalır.
 
 ## Başlarken
 
@@ -50,7 +54,8 @@ Görüntülerdeki kişiler ve kayıtlar uydurmadır.
 ## Güvenlik
 
 - Anahtar yalnızca tarayıcı açıkken bellekte durur. Diske yazılmaz, tarayıcı kapanınca silinir.
-- İstekler yalnızca sizin panelinize, HTTPS üzerinden gider. İzleyici ve üçüncü taraf sunucu yoktur.
+- İstekler yalnızca sizin panelinize, HTTPS üzerinden gider. İzleyici yoktur.
+- **Yeni Sürüme Bak**’a basarsanız son sürüm GitHub’a sorulur. Panelinizle ilgili hiçbir bilgi gönderilmez.
 - Ayrıntılar: [Gizlilik](PRIVACY.md)
 
 Sorular için: merhaba@domatesli.com

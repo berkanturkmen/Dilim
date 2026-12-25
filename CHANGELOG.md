@@ -1,5 +1,9 @@
 # Sürüm Notları
 
+## 0.2.0, 25 Aralık 2026
+
+- **Ayarlar**’da **Yeni Sürüme Bak** düğmesi. Yalnızca siz basınca çalışır.
+
 ## 0.1.0, 25 Aralık 2026
 
 İlk sürüm.

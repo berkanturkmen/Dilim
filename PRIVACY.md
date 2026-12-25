@@ -17,6 +17,8 @@ Dilim, kendi WISECP kurulumunuzdaki bilgileri gösteren, yalnızca okuyan bir ek
 
 Eklenti, girdiğiniz anahtarı kullanarak **yalnızca sizin eklediğiniz WISECP adreslerine**, HTTPS üzerinden istek gönderir. Geliştiriciye veya üçüncü bir tarafa bilgi göndermez. İçinde analiz, izleme, reklam veya uzaktan yüklenen kod yoktur. Dışarıdan yazı tipi veya betik yüklemez.
 
+**Yeni Sürüme Bak** düğmesine basarsanız eklenti son sürümün numarasını GitHub’a sorar. Bu istekte anahtarınız, panelinizin adresi veya kayıtlarınız bulunmaz. GitHub yalnızca IP adresinizi görür. Düğmeye basmazsanız bu istek yapılmaz.
+
 Demo, eklentinin içindeki örnek kayıtlarla çalışır ve ağa istek göndermez.
 
 ## İzinler
