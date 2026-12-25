@@ -8,6 +8,15 @@
 - Bağlantı kopsa bile aynı yanıt iki kez gitmez, yazdığınız kaybolmaz.
 - Yazışma ve fotoğraflar için anahtarınıza `Tickets/GetTicketMessages` ve `Tickets/GetTicketAttachment`, yanıt yazmak için `Tickets/AddTicketMessage` iznini ekleyin.
 
+### Düzeltme, 25 Aralık 2026
+
+- Panel adresi artık `http://` ile de başlayabilir, `localhost` da kabul edilir. İnternetteki bir adreste `http://` yazılırsa eklenti uyarır.
+- Fatura numarası iki kez `#` ile yazılmaz.
+- Müşterinin toplam geliri para birimiyle görünür.
+- Bitiş tarihi olmayan hizmette yanlış tarih yazmaz.
+- Ödeme dönemi ve ödeme yöntemi seçtiğiniz dilde yazar.
+- Destek talebindeki dosyalar yüklendikleri adla görünür.
+
 ## 0.3.0, 25 Aralık 2026
 
 - **Bugün** ekranı: bekleyen siparişler, yanıt bekleyen talepler, geciken faturalar ve yedi gün içinde biten hizmetler.

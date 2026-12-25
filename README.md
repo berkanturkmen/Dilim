@@ -48,13 +48,14 @@ Görüntülerdeki kişiler ve kayıtlar uydurmadır.
 ## Başlarken
 
 1. WISECP’nin sağ üstündeki soru işaretine basın, **API Kimlik Bilgileri** sayfasından bir yönetici anahtarı oluşturun. Anahtar `wak_` ile başlar ve yalnızca bir kez gösterilir.
-2. Anahtara şu izinleri verin: `Clients/GetClients`, `Clients/GetClient`, `Clients/GetClientsStats`, `Clients/GetClientSummary`, `Orders/GetOrders`, `Orders/GetOrder`, `Invoices/GetInvoices`, `Invoices/GetInvoice`, `Services/GetServices`, `Services/GetService`, `Tickets/GetTickets`, `Tickets/GetTicket`, `Tickets/GetTicketMessages`, `Tickets/GetTicketAttachment`, `Reference/GetCurrencies`. Dilim’den yanıt yazmak isterseniz `Tickets/AddTicketMessage` iznini de ekleyin.
+2. Anahtara şu izinleri verin: `Clients/GetClients`, `Clients/GetClient`, `Clients/GetClientsStats`, `Clients/GetClientSummary`, `Orders/GetOrders`, `Orders/GetOrder`, `Invoices/GetInvoices`, `Invoices/GetInvoice`, `Services/GetServices`, `Services/GetService`, `Tickets/GetTickets`, `Tickets/GetTicket`, `Tickets/GetTicketMessages`, `Tickets/GetTicketAttachment`, `Reference/GetCurrencies`. Dilim’den yanıt yazmak isterseniz `Tickets/AddTicketMessage` iznini de ekleyin. WISECP’de talep üstlenme açıksa yanıt yazmadan önce talebi panelinizde üstlenin.
 3. Dilim’de **Bağlantı Ekle**’ye basın, panel adresinizi ve anahtarı girin, Chrome’un sorduğu izni verin. Panelinizi bağlamadan denemek için **Demoyu Dene**’ye basın.
 
 ## Güvenlik
 
 - Anahtar yalnızca tarayıcı açıkken bellekte durur. Diske yazılmaz, tarayıcı kapanınca silinir.
-- İstekler yalnızca sizin panelinize, HTTPS üzerinden gider. İzleyici yoktur.
+- İstekler yalnızca sizin panelinize gider. İzleyici yoktur.
+- Panel adresiniz `http://` veya `https://` olabilir. İnternetteki bir panelde `https://` kullanın, yoksa anahtarınız ağda şifresiz gider.
 - Bağlı olduğunuz sürece beş dakikada bir panelinize yeni sipariş sorar. Bildirimde yalnızca sipariş numarası ve bağlantı adı yazar.
 - `Tickets/AddTicketMessage` iznini vermezseniz Dilim yalnızca okur. Verirseniz anahtarınızı ele geçiren biri müşterilerinize sizin adınızla yazabilir, anahtarı kimseyle paylaşmayın.
 - Müşterinin talebe eklediği gizli bilgiler ve şifreli mesajlar gösterilmez.
