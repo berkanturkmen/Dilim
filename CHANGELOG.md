@@ -1,5 +1,13 @@
 # Sürüm Notları
 
+## 0.4.0, 25 Aralık 2026
+
+- **Yazışma:** Destek talebinde bütün mesajlar, kimin ne zaman yazdığıyla.
+- **Fotoğraflar** mesajın altında görünür, basınca büyür. Öbür dosyaların adı ve boyutu yazar.
+- **Yanıt yazma:** İzin verirseniz müşteriye doğrudan Dilim’den yanıt yazarsınız.
+- Bağlantı kopsa bile aynı yanıt iki kez gitmez, yazdığınız kaybolmaz.
+- Yazışma ve fotoğraflar için anahtarınıza `Tickets/GetTicketMessages` ve `Tickets/GetTicketAttachment`, yanıt yazmak için `Tickets/AddTicketMessage` iznini ekleyin.
+
 ## 0.3.0, 25 Aralık 2026
 
 - **Bugün** ekranı: bekleyen siparişler, yanıt bekleyen talepler, geciken faturalar ve yedi gün içinde biten hizmetler.
