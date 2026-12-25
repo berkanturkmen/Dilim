@@ -9,3 +9,7 @@
 - Birden fazla WISECP paneli.
 - Ağa çıkmayan örnek veri.
 - Türkçe ve İngilizce, açık ve koyu görünüm.
+
+### Düzeltme, 25 Aralık 2026
+
+- Bağlantı ekranı, anahtarın WISECP’de hangi sayfada oluşturulacağını doğru yazar.

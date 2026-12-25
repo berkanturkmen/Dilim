@@ -43,7 +43,7 @@ Görüntülerdeki kişiler ve kayıtlar uydurmadır.
 
 ## Başlarken
 
-1. WISECP’de **Ayarlar → API Credentials** sayfasından bir yönetici anahtarı oluşturun. Anahtar `wak_` ile başlar ve yalnızca bir kez gösterilir.
+1. WISECP’nin sağ üstündeki soru işaretine basın, **API Kimlik Bilgileri** sayfasından bir yönetici anahtarı oluşturun. Anahtar `wak_` ile başlar ve yalnızca bir kez gösterilir.
 2. Anahtara şu izinleri verin: `Clients/GetClients`, `Clients/GetClient`, `Clients/GetClientsStats`, `Clients/GetClientSummary`, `Orders/GetOrders`, `Orders/GetOrder`, `Invoices/GetInvoices`, `Invoices/GetInvoice`, `Services/GetServices`, `Services/GetService`, `Reference/GetCurrencies`.
 3. Dilim’de **Bağlantı Ekle**’ye basın, panel adresinizi ve anahtarı girin, Chrome’un sorduğu izni verin. Panelinizi bağlamadan denemek için **Demoyu Dene**’ye basın.
 
