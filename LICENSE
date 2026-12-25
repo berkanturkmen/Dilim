@@ -1,0 +1,27 @@
+Dilim Lisansı
+
+Telif hakkı (c) 2026 Berkan Türkmen. Tüm hakları saklıdır.
+
+1. Kullanım izni. Bu yazılımı kişisel veya ticari amaçla ücretsiz olarak
+   indirebilir, kurabilir ve kullanabilirsiniz.
+
+2. Kısıtlamalar. Telif hakkı sahibinin önceden yazılı izni olmadan:
+   a) yazılımı yeniden dağıtamaz, satamaz, kiralayamaz, alt lisansla veremez;
+      kendi adınızla veya başka bir adla (eklenti mağazaları dahil)
+      yayınlayamazsınız;
+   b) yazılımı değiştiremez, ondan türetilmiş çalışmalar yapamazsınız;
+   c) telif hakkı ve lisans bildirimlerini kaldıramaz veya değiştiremezsiniz.
+
+3. Üçüncü taraf bileşenler. Yazılım, kendi lisanslarıyla dağıtılan üçüncü taraf
+   bileşenler içerir. Bunların arasında Vue.js (MIT Lisansı) ve Inter
+   (SIL Open Font License 1.1) vardır. Bu bileşenler için kendi lisansları
+   geçerlidir.
+
+4. Garanti yoktur. YAZILIM "OLDUĞU GİBİ" SUNULUR. SATILABİLİRLİK, BELİRLİ BİR
+   AMACA UYGUNLUK VE HAK İHLALİ OLMAMASI DAHİL ANCAK BUNLARLA SINIRLI OLMAMAK
+   ÜZERE, AÇIK VEYA ZIMNİ HİÇBİR GARANTİ VERİLMEZ. TELİF HAKKI SAHİBİ, YAZILIMDAN
+   VEYA KULLANIMINDAN DOĞAN YA DA BUNLARLA BAĞLANTILI HİÇBİR TALEPTEN, ZARARDAN
+   VEYA BAŞKA BİR YÜKÜMLÜLÜKTEN SORUMLU TUTULAMAZ.
+
+5. Markalar. WISECP, sahibinin markasıdır. Bu yazılım bağımsız bir projedir;
+   WISECP ile bağlantılı değildir ve WISECP tarafından onaylanmamıştır.

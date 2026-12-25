@@ -1,0 +1,11 @@
+# Sürüm Notları
+
+## 0.1.0, 25 Aralık 2026
+
+İlk sürüm.
+
+- Müşteriler, siparişler, faturalar ve hizmetler tek pencerede, sayıları menüde.
+- Bütün bölümlerde tek arama, durum süzgeci ve kayıt ayrıntısı.
+- Birden fazla WISECP paneli.
+- Ağa çıkmayan örnek veri.
+- Türkçe ve İngilizce, açık ve koyu görünüm.

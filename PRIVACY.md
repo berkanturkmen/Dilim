@@ -1,0 +1,33 @@
+# Gizlilik Politikası
+
+*Son güncelleme: 25 Aralık 2026*
+
+Dilim, kendi WISECP kurulumunuzdaki bilgileri gösteren, yalnızca okuyan bir eklentidir. Bu sayfa, eklentinin hangi bilgileri kullandığını ve bu bilgilerin nereye gittiğini anlatır.
+
+## Eklentinin Sakladığı Bilgiler
+
+| Bilgi | Nerede | Ne kadar süre |
+| --- | --- | --- |
+| Bağlantı adları ve WISECP adresleri | Bilgisayarınızda, `chrome.storage.local` içinde | Bağlantıyı silene veya eklentiyi kaldırana kadar |
+| Dil ve tema seçiminiz | Bilgisayarınızda, `chrome.storage.local` içinde | Siz değiştirene veya eklentiyi kaldırana kadar |
+| WISECP yönetici anahtarları | Yalnızca bellekte, `chrome.storage.session` içinde | Oturumu kapatana veya tarayıcı kapanana kadar |
+| Panelden gelen kayıtlar (müşteri, sipariş, fatura, hizmet) | Eklentinin arka planında, bellekte | 20 saniye ile 10 dakika arası veya arka plan durana kadar |
+
+## Bilgiler Nereye Gider
+
+Eklenti, girdiğiniz anahtarı kullanarak **yalnızca sizin eklediğiniz WISECP adreslerine**, HTTPS üzerinden istek gönderir. Geliştiriciye veya üçüncü bir tarafa bilgi göndermez. İçinde analiz, izleme, reklam veya uzaktan yüklenen kod yoktur. Dışarıdan yazı tipi veya betik yüklemez.
+
+Demo, eklentinin içindeki örnek kayıtlarla çalışır ve ağa istek göndermez.
+
+## İzinler
+
+- **`storage`**: Bağlantılarınızı ve tercihlerinizi bilgisayarınızda saklar.
+- **Site erişimi (isteğe bağlı)**: Eklediğiniz her WISECP adresi için ayrıca istenir, eklenti o adresteki API'ye böyle bağlanır. Bağlantıyı silince erişim geri verilir.
+
+## Kontrol Sizde
+
+İstediğiniz zaman bağlantıları silebilir, oturumu kapatabilir veya eklentiyi kaldırabilirsiniz. Eklentiyi kaldırınca sakladığı her şey silinir.
+
+## İletişim
+
+merhaba@domatesli.com
